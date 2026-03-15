@@ -23,7 +23,7 @@ const agentData: AgentCategory = {
       category: "Customer Support",
       language: "English",
       description: "Provides 24/7 inbound call answering for FAQs and customer triage",
-      audioSrc: "/media/customer-support.mp3",
+      audioSrc: "https://www.bolna.ai/media/customer-support.mp3",
       cloneUrl: "https://www.bolna.ai/a/4f0d937f-3d07-479b-9352-9f3271285d8a",
       phoneNumber: "+918035317400"
     },
@@ -32,7 +32,7 @@ const agentData: AgentCategory = {
       category: "Cart Abandonment",
       language: "English + Hindi",
       description: "Calls customers with abandoned items in carts, recovering sales",
-      audioSrc: "/media/cart-abandonment.mp3",
+      audioSrc: "https://www.bolna.ai/media/cart-abandonment.mp3",
       cloneUrl: "https://www.bolna.ai/a/57ad261e-2bbc-4fb4-aefd-74b92ed1bed5",
       phoneNumber: "+918035317449"
     },
@@ -41,7 +41,7 @@ const agentData: AgentCategory = {
       category: "COD Confirmation",
       language: "English + Hindi",
       description: "Handles a variety of last mile logistics tasks, saving human effort",
-      audioSrc: "/media/cod-confirmation.mp3",
+      audioSrc: "https://www.bolna.ai/media/cod-confirmation.mp3",
       cloneUrl: "https://www.bolna.ai/a/42a04bee-a4e9-442c-bf85-c6e6064ad976",
       phoneNumber: "+918035317450"
     },
@@ -50,7 +50,7 @@ const agentData: AgentCategory = {
       category: "Recruitment",
       language: "English",
       description: "AI agents that screen, interview, and onboard candidates at scale",
-      audioSrc: "/media/recruitment.mp3",
+      audioSrc: "https://www.bolna.ai/media/recruitment.mp3",
       cloneUrl: "https://www.bolna.ai/a/9a2faf53-00b8-4213-8f8c-cad6011d9f9b",
       phoneNumber: "+918035317441"
     }
@@ -61,7 +61,7 @@ const agentData: AgentCategory = {
       category: "Recruitment",
       language: "English",
       description: "AI agents that screen, interview, and onboard candidates at scale",
-      audioSrc: "/media/recruitment.mp3",
+      audioSrc: "https://www.bolna.ai/media/recruitment.mp3",
       cloneUrl: "https://www.bolna.ai/a/9a2faf53-00b8-4213-8f8c-cad6011d9f9b",
       phoneNumber: "+918035317441"
     },
@@ -70,7 +70,7 @@ const agentData: AgentCategory = {
       category: "Lead Qualification",
       language: "Hindi",
       description: "Calls every lead to ask qualifying questions, answer FAQs, and warmly introduce the business",
-      audioSrc: "/media/lead-qualification.mp3",
+      audioSrc: "https://www.bolna.ai/media/lead-qualification.mp3",
       cloneUrl: "https://www.bolna.ai/a/lead-qualification",
       phoneNumber: "+918035317443"
     },
@@ -79,7 +79,7 @@ const agentData: AgentCategory = {
       category: "Onboarding",
       language: "English",
       description: "Conducts personalized guidance calls to warmly onboard users",
-      audioSrc: "/media/onboarding.mp3",
+      audioSrc: "https://www.bolna.ai/media/onboarding.mp3",
       cloneUrl: "https://www.bolna.ai/a/onboarding",
       phoneNumber: "+918035317448"
     },
@@ -88,7 +88,7 @@ const agentData: AgentCategory = {
       category: "Announcements",
       language: "English + Hindi",
       description: "Keeps users engaged with all feature upgrades and product launches",
-      audioSrc: "/media/announcements.mp3",
+      audioSrc: "https://www.bolna.ai/media/announcements.mp3",
       cloneUrl: "https://www.bolna.ai/a/announcements",
       phoneNumber: "+918035317403"
     }
@@ -99,7 +99,7 @@ const agentData: AgentCategory = {
       category: "Onboarding",
       language: "English",
       description: "Conducts personalized guidance calls to warmly onboard users",
-      audioSrc: "/media/onboarding.mp3",
+      audioSrc: "https://www.bolna.ai/media/onboarding.mp3",
       cloneUrl: "https://www.bolna.ai/a/onboarding",
       phoneNumber: "+918035317448"
     },
@@ -108,7 +108,7 @@ const agentData: AgentCategory = {
       category: "Customer Support",
       language: "English",
       description: "Provides 24/7 inbound call answering for FAQs and customer triage",
-      audioSrc: "/media/customer-support.mp3",
+      audioSrc: "https://www.bolna.ai/media/customer-support.mp3",
       cloneUrl: "https://www.bolna.ai/a/4f0d937f-3d07-479b-9352-9f3271285d8a",
       phoneNumber: "+918035317400"
     },
@@ -117,7 +117,7 @@ const agentData: AgentCategory = {
       category: "Reminders",
       language: "English + Hindi",
       description: "Automates all reminders, from EMIs and collections to form filling deadlines",
-      audioSrc: "/media/reminders.mp3",
+      audioSrc: "https://www.bolna.ai/media/reminders.mp3",
       cloneUrl: "https://www.bolna.ai/a/reminders",
       phoneNumber: "+918035317402"
     },
@@ -126,7 +126,7 @@ const agentData: AgentCategory = {
       category: "Front Desk",
       language: "English",
       description: "Answers every call to handle clinic, hotel, and office scheduling",
-      audioSrc: "/media/front-desk.mp3",
+      audioSrc: "https://www.bolna.ai/media/front-desk.mp3",
       cloneUrl: "https://www.bolna.ai/a/front-desk",
       phoneNumber: "+918035317405"
     }
@@ -137,7 +137,7 @@ const agentData: AgentCategory = {
       category: "Reminders",
       language: "English + Hindi",
       description: "Automates all reminders, from EMIs and collections to form filling deadlines",
-      audioSrc: "/media/reminders.mp3",
+      audioSrc: "https://www.bolna.ai/media/reminders.mp3",
       cloneUrl: "https://www.bolna.ai/a/reminders",
       phoneNumber: "+918035317402"
     },
@@ -146,7 +146,7 @@ const agentData: AgentCategory = {
       category: "Customer Support",
       language: "English",
       description: "Provides 24/7 inbound call answering for FAQs and customer triage",
-      audioSrc: "/media/customer-support.mp3",
+      audioSrc: "https://www.bolna.ai/media/customer-support.mp3",
       cloneUrl: "https://www.bolna.ai/a/4f0d937f-3d07-479b-9352-9f3271285d8a",
       phoneNumber: "+918035317400"
     },
@@ -155,7 +155,7 @@ const agentData: AgentCategory = {
       category: "Lead Qualification",
       language: "Hindi",
       description: "Calls every lead to ask qualifying questions, answer FAQs, and warmly introduces the business",
-      audioSrc: "/media/lead-qualification.mp3",
+      audioSrc: "https://www.bolna.ai/media/lead-qualification.mp3",
       cloneUrl: "https://www.bolna.ai/a/lead-qualification",
       phoneNumber: "+918035317443"
     },
@@ -164,7 +164,7 @@ const agentData: AgentCategory = {
       category: "Announcements",
       language: "English + Hindi",
       description: "Keeps users engaged with all feature upgrades and product launches",
-      audioSrc: "/media/announcements.mp3",
+      audioSrc: "https://www.bolna.ai/media/announcements.mp3",
       cloneUrl: "https://www.bolna.ai/a/announcements",
       phoneNumber: "+918035317403"
     }
@@ -175,7 +175,7 @@ const agentData: AgentCategory = {
       category: "Front Desk",
       language: "English",
       description: "Answers every call to handle clinic, hotel, and office scheduling",
-      audioSrc: "/media/front-desk.mp3",
+      audioSrc: "https://www.bolna.ai/media/front-desk.mp3",
       cloneUrl: "https://www.bolna.ai/a/front-desk",
       phoneNumber: "+918035317405"
     },
@@ -184,7 +184,7 @@ const agentData: AgentCategory = {
       category: "Surveys",
       language: "English",
       description: "Automated NPS, feedback & product surveys with detailed personalised questioning",
-      audioSrc: "/media/surveys.mp3",
+      audioSrc: "https://www.bolna.ai/media/survey.mp3",
       cloneUrl: "https://www.bolna.ai/a/surveys",
       phoneNumber: "+918035317408"
     },
@@ -193,7 +193,7 @@ const agentData: AgentCategory = {
       category: "Onboarding",
       language: "English",
       description: "Conducts personalized guidance calls to warmly onboard users",
-      audioSrc: "/media/onboarding.mp3",
+      audioSrc: "https://www.bolna.ai/media/onboarding.mp3",
       cloneUrl: "https://www.bolna.ai/a/onboarding",
       phoneNumber: "+918035317448"
     },
@@ -202,7 +202,7 @@ const agentData: AgentCategory = {
       category: "Announcements",
       language: "English + Hindi",
       description: "Keeps users engaged with all feature upgrades and product launches",
-      audioSrc: "/media/announcements.mp3",
+      audioSrc: "https://www.bolna.ai/media/announcements.mp3",
       cloneUrl: "https://www.bolna.ai/a/announcements",
       phoneNumber: "+918035317403"
     }
